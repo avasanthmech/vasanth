@@ -1,0 +1,4 @@
+-keep class com.tamillive.tv.data.local.** { *; }
+-dontwarn org.conscrypt.**
+-dontwarn org.bouncycastle.**
+-dontwarn org.openjsse.**
